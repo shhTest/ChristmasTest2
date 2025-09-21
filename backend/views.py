@@ -8,6 +8,7 @@ import time
 
 # 歌詞陣列
 LYRICS = [
+    "歌詞由前端一次性 fetch(資料來源：後端）",
     "We wish you a Merry Christmas",
     "And a Happy New Year",
 ]
@@ -29,6 +30,7 @@ def emojis(request):
     ]
     return JsonResponse({"emojis": emoji_with_props})
 
+#  隨機產生 10 片雪花的屬性（位置、大小、下落時間）
 def snowflakes(request):
     snowflakes = [
         {
